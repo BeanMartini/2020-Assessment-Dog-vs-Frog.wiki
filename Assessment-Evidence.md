@@ -1,18 +1,18 @@
 # 2020 Programming Assessment
 
-To start with I had to come up with an idea for a game. Seeing as it is to be designed for young kids, I thought it would be cool to have a rhyme in the title and have the game based on animals. So the idea of Dog versus frog was born.
+To start with I had to come up with an idea for a game. Seeing as it is to be designed for seven year old children, I thought it would be cool to have a rhyme in the title to get them interested in the game. I also thought it would be good to have the game based on animals. So the idea of Dog versus frog was born.
 
 ## Inputs: 
-Player's name, number of lives, click to stop and start game, pressing up, down, left and right arrows to move person up, down, left and right
+Player's name, number of lives, click to stop and start game, pressing up, down, left and right arrows to move person up, down, left and right, click button to shoot at enemies
 
 ## Outputs:
-Display score, number of lives remaining, players name, missiles moving left to right, and person moving up, down, left and right.
+Display score, number of lives remaining, players name, missiles moving left to right, players objects getting shot at enemies, top 10 scores, and person moving up, down, left and right.
 
 ## Variables:
 Lives as integer, score as an integer, area as rectangle, person as bitmap
 
 ## Processing:
-The program needs to move the missiles across the panel from left to right. The program needs to check for collisions between the person and the missiles, and whether the missiles have passed the player and hit the right edge of the screen; then update the score and lives appropriately. If a certain score is reached, the missiles speeds increase. Another timer will be used to animate the missiles, and another to animate the person. The program also needs to check for a keydown event to see whether the up, down, left or right arrow key was pressed, to move the person. There will also be a key up event to allow for smooth movement.
+The program needs to move the enemies across the panel from left to right. The program needs to check for collisions between the dog and the enemies, and whether the enemies have passed the player and hit the right edge of the screen; then update the score and lives appropriately. If a certain score is reached, the enemies speeds increase. Another timer will be used to animate the enemies, and another to animate the dog. The program also needs to check for a keydown event to see whether the up, down, left or right arrow key was pressed, to move the dog. There will also be a key up event to allow for smooth movement.
 
 ## Pseudocode:
 
