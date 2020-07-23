@@ -32,26 +32,32 @@ When the user clicks ‘Start’, enable timers to start the game.
 
 Repeat
 
-Move missiles across the screen.
+Move enemies across the screen.
 
 Move the player’s character left, right, up or down in response to the arrow keys.
 
-If a missile reaches the right of the screen then
+Shoot objects in response to key pressed by player
+
+If an enemy reaches the right of the screen then
 * Place missile back on the left of the screen
 * Increase score by 1.
 * Display the score.
 
-If a missile hits the player’s character then
-* Decrease lives by 1
-* Display the score.
+If an enemy hits the player’s character then
+* Decrease lives by 1.
+* Display the lives.
 
-If lives reach 0 then display game over screen.
+If an enemy is hit by the players projectile then
+* Place enemy back on left of screen.
+* Increase score by 1.
+
+If lives reach 0 then display game over screen with top ten scores and players score.
 
 Until user clicks the ‘Quit’ button or game is over.
 
 ## Initial Game Design:
 
-![Game design](https://user-images.githubusercontent.com/51724738/59809658-a5857180-9355-11e9-9933-e6d593443b59.PNG)
+![Game design]
 
 ## Documenting:
 
