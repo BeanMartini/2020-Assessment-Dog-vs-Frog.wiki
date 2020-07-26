@@ -1,4 +1,4 @@
-````# 2020 Programming Assessment
+# 2020 Programming Assessment
 
 To start with I had to come up with an idea for a game. Seeing as it is to be designed for seven year old children, I thought it would be cool to have a rhyme in the title to get them interested in the game. I also thought it would be good to have the game based on animals. So the idea of Dog versus frog was born.
 
