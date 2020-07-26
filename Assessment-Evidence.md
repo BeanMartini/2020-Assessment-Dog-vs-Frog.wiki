@@ -57,7 +57,7 @@ Until user clicks the ‘Quit’ button or game is over.
 
 ## Initial Game Design:
 
-![](https://drive.google.com/file/d/1WnmEF7Gce8nL8ioo-gdFgqObrdyo0YeJ/view?usp=sharing)
+![dog vs frog](https://user-images.githubusercontent.com/51724738/88490894-db823400-cff2-11ea-9284-d21a24558f31.PNG)
 
 ## Documenting:
 
