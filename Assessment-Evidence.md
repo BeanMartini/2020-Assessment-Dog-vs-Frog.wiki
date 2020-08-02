@@ -62,4 +62,4 @@ Until user clicks the ‘Quit’ button or game is over.
 ## Documenting:
 
 The documenting of the creation of my game can be found at the link below.
-https://docs.google.com/document/d/1QRvwNNNL1gJ5JDsJed5LYU8rxFYnADEPh_zoLtU9BP0/edit?usp=sharing 
+https://docs.google.com/document/d/1Pbf0eRmZIDeDZTD5_8kG1Tvl6bOXjIIpu6z5vH6g6HM/edit?usp=sharing
